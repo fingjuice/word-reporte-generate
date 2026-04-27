@@ -1,0 +1,26 @@
+[
+  {
+    "name": "template_retriever",
+    "description": "word周报、月报、会议纪要模板生成助手, 根据报告类型(周报/月报/会议纪要)检索模板路径",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "report_type": { "type": "string", "enum": ["周报", "月报", "会议纪要"] }
+      },
+      "required": ["report_type"]
+    }
+  },
+  {
+    "name": "word_document_generator",
+    "description": "渲染 Word 文档并生成下载链接",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "folder_full_id": { "type": "string" },
+        "path": { "type": "string" },
+        "text": { "type": "object" }
+      },
+      "required": ["folder_full_id", "path", "text"]
+    }
+  }
+]

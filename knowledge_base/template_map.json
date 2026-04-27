@@ -1,0 +1,31 @@
+{
+  "templates": [
+    {
+      "type": "周报",
+      "folder_full_id": "fld_weekly_001",
+      "path": "templates/工作汇报-周报模板.docx",
+      "tags": [
+        "周报",
+        "周总结"
+      ]
+    },
+    {
+      "type": "月报",
+      "folder_full_id": "fld_monthly_001",
+      "path": "templates/工作汇报-月报模板.docx",
+      "tags": [
+        "月报",
+        "月总结"
+      ]
+    },
+    {
+      "type": "会议纪要",
+      "folder_full_id": "fld_meeting_001",
+      "path": "templates/通用会议纪要模板.docx",
+      "tags": [
+        "会议纪要",
+        "会议记录"
+      ]
+    }
+  ]
+}
